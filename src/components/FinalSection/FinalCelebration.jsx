@@ -384,7 +384,7 @@ function FinalCelebration() {
             mb-1
           "
         >
-          Happy birthday, my friend! 🎂
+          Happy birthday Madina! 🎂
         </motion.p>
 
         {/* ====================================
