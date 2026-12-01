@@ -76,7 +76,7 @@ function Welcome({ nextStep }) {
           }}
           className="text-lg text-gray-500 mb-4"
         >
-          Today is your special day.
+          Today is your special day Madina.
         </motion.p>
 
         {/* Message */}
