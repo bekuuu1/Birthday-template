@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background: linear-gradient(
+    to bottom,
+    #fff5f7,
+    #ffe4ec
+  );
+
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+.font-cursive {
+  font-family: "Babyday", cursive;
+}
+.font-romantic {
+  font-family: "Great Vibes", cursive;
+}
+::selection {
+  background-color: #ffb6c1;
+}
+
+/* Custom Scrollbar */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 999px;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.25) transparent;
+}
+
+@font-face {
+  font-family: "Babyday";
+  src: url("./assets/fonts/Babyday.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.font-babyday {
+  font-family: "Babyday", cursive;
+}
+/* Self‑hosted Montserrat – place the downloaded .woff2 files in src/assets/fonts/ */
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/montserrat-v31-latin-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* src/fonts.css */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-display-v40-latin-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* src/fonts.css */
+@font-face {
+  font-family: "Great Vibes";
+  src: url("./assets/fonts/great-vibes-v21-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+:root { color: #4b2533; }
+button:focus-visible, [role="button"]:focus-visible, a:focus-visible { outline: 3px solid #8d2c52; outline-offset: 5px; }
+.login-screen { display: grid; grid-template-columns: 1fr 1fr; min-height: 100dvh; background: #fffdd0; }
+.login-note { background: #ff0000; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 28px; }
+.login-eyebrow { font-size: 10px; letter-spacing: .22em; }
+.login-note img { width: clamp(130px, 20vw, 250px); height: clamp(130px, 20vw, 250px); object-fit: contain; margin: 26px 0 15px; }
+.login-note h1 { font-family: 'Playfair Display', serif; font-size: clamp(25px, 3vw, 44px); line-height: 1.2; margin: 0 0 20px; }
+.login-note p { font-size: 13px; line-height: 1.9; max-width: 330px; }
+.login-signature { font-family: 'Great Vibes', cursive; font-size: 26px; margin-top: 40px; }
+.login-keypad { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 36px 16px; }
+.login-feedback { font-size: 11px; color: #8b3340; text-align: center; max-width: 280px; min-height: 35px; margin-top: 24px; line-height: 1.8; }
+.keepsake-label { letter-spacing: .2em; font-size: 10px; color: #9a4c64; margin-bottom: 12px; }
+.memory-screen { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 32px 20px; background: #fff3ee; }
+.memory-screen > h1 { font-family: 'Playfair Display', serif; font-size: clamp(26px, 4vw, 42px); margin-bottom: 28px; color: #86334d; }
+.memory-card { width: min(100%, 340px); padding: 14px 14px 24px; background: white; box-shadow: 0 12px 45px #7d43501a; border: 1px solid #efddd5; touch-action: pan-y; }
+.memory-photo { width: 100%; height: 225px; object-fit: cover; }
+.memory-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f3ded1; }
+.memory-placeholder > span { font-size: 45px; margin-bottom: 18px; }
+.memory-placeholder > p { font-family: 'Great Vibes', cursive; font-size: 32px; line-height: 1.25; color: #754235; }
+.memory-color-1 { background: #f7edce; }
+.memory-color-2 { background: #e1e9e5; }
+.memory-card h2 { font-family: 'Playfair Display', serif; font-size: 22px; margin: 22px 0 12px; color: #86334d; }
+.memory-card > p { font-size: 13px; line-height: 1.9; padding: 0 10px; color: #715663; }
+.memory-navigation { display: flex; align-items: center; gap: 28px; margin: 22px 0 16px; }
+.memory-navigation button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid #d7acb7; font-size: 20px; }
+.memory-navigation button:disabled { opacity: .3; cursor: default; }
+.memory-navigation span { font-size: 12px; }
+.journey-button { padding: 13px 25px; border-radius: 999px; background: #be355f; color: white; font-size: 13px; }
+@media (max-width: 639px) {
+  .login-screen { grid-template-columns: 1fr; }
+  .login-note { padding: 24px 20px; }
+  .login-note img { width: 105px; height: 105px; margin: 10px 0; }
+  .login-note h1 { font-size: 26px; margin-bottom: 10px; }
+  .login-note p { font-size: 12px; }
+  .login-signature { display: none; }
+  .login-keypad { padding: 24px 16px; }
+  .login-keypad .mb-5 { margin-bottom: 12px; }
+  .login-keypad .mb-5 > div { display: none; }
+  .login-feedback { margin-top: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
