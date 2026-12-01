@@ -62,10 +62,3 @@ CHROME_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' npm t
 ```
 
 The browser tests cover wrong/correct PINs, repeated balloon clicks, keyboard-accessible interactions, every section through replay, and mobile/desktop widths.
-
-## Source credits
-
-- https://github.com/RUSS-Sebastian/GirlFriendBirthdayWebsite — keypad, cat stickers, and self-hosted fonts.
-- https://github.com/rkdranjit/a-little-surprise — birthday journey, illustrations, sounds, and motion.
-
-The original repositories did not include a license file in these checkouts. Their authors retain ownership of their original work and assets.
