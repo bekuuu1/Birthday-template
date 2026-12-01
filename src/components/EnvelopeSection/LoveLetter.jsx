@@ -76,7 +76,7 @@ function LoveLetter() {
           md:mb-4
         "
       >
-        A Message From My Heart ❤️
+        A Message From Me ❤️
       </h1>
 
       {/* ======================================
