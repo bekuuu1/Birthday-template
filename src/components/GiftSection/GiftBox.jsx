@@ -31,7 +31,7 @@ function GiftBox({ nextStep }) {
   // ==========================================
 
   const hearts = useMemo(() => {
-    return Array.from({ length: 75 }).map(
+    return Array.from({ length: 100 }).map(
       (_, index) => ({
         id: index,
 
@@ -79,7 +79,11 @@ function GiftBox({ nextStep }) {
           "💖",
           "💓",
           "❤️",
-        ][Math.floor(Math.random() * 6)],
+          "😘",
+          "🥳",
+          "🌹",
+          "🔥",
+        ][Math.floor(Math.random() * 10)],
       })
     );
   }, []);
